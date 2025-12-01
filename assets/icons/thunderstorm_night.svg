@@ -1,0 +1,21 @@
+<svg width="181" height="240" viewBox="0 0 181 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M39.2744 0C61.8389 4.83031 78.7578 24.8849 78.7578 48.8916C78.7578 76.5058 56.3721 98.8916 28.7578 98.8916C18.0524 98.8916 8.13414 95.5251 0 89.7959C28.8665 88.1178 51.7578 64.1788 51.7578 34.8916C51.7578 21.6455 47.0746 9.49367 39.2744 0Z" fill="url(#paint0_linear_90_478)"/>
+<rect x="11" y="89" width="170" height="60" rx="30" fill="white"/>
+<circle cx="86" cy="89" r="40" fill="white"/>
+<circle cx="126" cy="89" r="25" fill="white"/>
+<path d="M55.0752 165L48.0752 204.625H41L55.0752 165Z" fill="#FFBF00"/>
+<path d="M46.0771 239.25L53.0771 199.625H60.1523L46.0771 239.25Z" fill="#FFBF00"/>
+<path d="M42.7821 199.625H60.0762L58.3717 204.625H41.0762L42.7821 199.625Z" fill="#FFBF00"/>
+<path d="M105.075 165L98.0752 204.625H91L105.075 165Z" fill="#FFBF00"/>
+<path d="M96.0771 239.25L103.077 199.625H110.152L96.0771 239.25Z" fill="#FFBF00"/>
+<path d="M92.7821 199.625H110.076L108.372 204.625H91.0762L92.7821 199.625Z" fill="#FFBF00"/>
+<path d="M155.075 165L148.075 204.625H141L155.075 165Z" fill="#FFBF00"/>
+<path d="M146.077 239.25L153.077 199.625H160.152L146.077 239.25Z" fill="#FFBF00"/>
+<path d="M142.782 199.625H160.076L158.372 204.625H141.076L142.782 199.625Z" fill="#FFBF00"/>
+<defs>
+<linearGradient id="paint0_linear_90_478" x1="39.3789" y1="0" x2="39.3789" y2="98.8916" gradientUnits="userSpaceOnUse">
+<stop stop-color="#94BFFF"/>
+<stop offset="1" stop-color="#4F30FF"/>
+</linearGradient>
+</defs>
+</svg>
